@@ -9,4 +9,4 @@ AIVideo.com's seven live Meta ads (Ad Library, 6 Dec 2026) are 7 to 12 minute vi
 - `tools/render.py` renders them with ffmpeg + ASS.
 - `src/` is the page (Vite, React, Tailwind 4, framer-motion, lenis).
 
-Live: https://aivideo-by-dhruv.chindhru.workers.dev
+Live: https://dhruvpaleja.github.io/aivideo-cuts/
